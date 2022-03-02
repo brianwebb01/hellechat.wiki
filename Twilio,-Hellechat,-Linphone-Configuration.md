@@ -110,8 +110,11 @@ This document provides step by step directions for how to provision a phone numb
 Return to your Linphone application and attempt a call to the number which you have verified with Twilio. After a brief message about the trial account, the call should go through. If you can complete a test call to your own number, your configuration is complete. You are now restricted to only calling verified numbers. I have seen this fail with some VOIP numbers. If this happens to you, do not be alarmed. As long as you receive a confirmed test call message from Twilio, your configuration is complete. If you would like to remove all restrictions to make and receive calls to and from any number, you must “Upgrade” the account. The following should be conducted within the Twilio portal.
 
 • Return to the Dashboard in the upper left menu.
+
 • Click the “upgrade” link and provide all requested billing details.
+
 • Provide any credit, debit, or registered prepaid card.
+
 • Apply $20 to the account.
 
 You should now have an unrestricted Twilio account which should be fully functional for voice calls. Please do not upgrade the account until you know your test calls are going through. You should also have a fully functional VOIP application which can facilitate calls. 
