@@ -16,8 +16,5 @@
 ## Enable registration, register in web app, disable again
 - @TODO
 
-## Add a Twilio 'service account'
-- @TODO
-
-## Add phone number
-- @TODO
+## Application Setup
+You are now ready to configure the application to handle your phone numbers, messages, voicemails etc.  This requires the setup of additional resources through your VOIP provider.  This information can be found [here](https://github.com/brianwebb01/hellechat/wiki/Twilio,-Hellechat,-Linphone-Configuration)
